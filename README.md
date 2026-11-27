@@ -15,21 +15,20 @@ VR, AR, MR 체험을 **세 가지 미션**으로 연결한 스마트폰 중심 �
 - `index.html` : 전체 미션 화면, 퀴즈, 진행률, 완료 인증서
 - `README.md` : 프로젝트 소개와 배포 안내
 
-## 기존 XR 체험 주소 연결 (중요)
+## XR 체험 주소 연결
 
-`index.html` 맨 아래 `<script>` 내부의 `LINKS` 값을 실제 배포 주소로 바꿔 주세요.
+다음 네 가지 체험 버튼은 지정된 GitHub Pages 주소로 연결됩니다. 각 체험은 새 탭에서 실행됩니다.
 
-```javascript
-const LINKS = {
-  arPanel: 'https://실제-설명판-AR-주소/',
-  arVideo: 'https://실제-영상-AR-주소/',
-  mr: 'https://실제-MR-주소/'
-};
-```
+| 버튼 | 실행 주소 |
+| --- | --- |
+| VR 탐험 열기 | https://imm-content.github.io/statue-liberty-vr/ |
+| AR 설명판 체험 | https://imm-content.github.io/season3-ar-plus/ |
+| AR 영상 체험 | https://imm-content.github.io/ar-travel/ |
+| MR 배치 체험 | https://imm-content.github.io/statue-liberty-touch-mr/ |
 
-VR은 기존에 공개된 `https://ilmac-knu.github.io/statue-liberty-vr/` 주소로 연결되어 있습니다. 이 URL은 기존 사이트에 접속하기 위한 **기술적 주소**이며 화면이나 설명문에 단체 이름을 표시하지 않습니다.
+VR 주소는 HTML의 링크에, AR·MR 주소는 `index.html`의 `LINKS` 항목에 설정되어 있습니다.
 
-**주의:** AR 설명판, AR 영상, MR 주소는 확인되지 않아 기본값이 비어 있습니다. 실제 주소를 입력하기 전에는 해당 버튼 대신 설정 안내가 나옵니다. 미션 화면은 별도 체험을 직접 실행했는지 기술적으로 검증하지 않으며, 문제 정답 또는 사용자 체크로 완료 여부를 기록합니다.
+미션 화면은 별도 체험의 실행 여부를 자동으로 검증하지 않으며, 문제 정답 또는 사용자 체크로 완료 여부를 기록합니다.
 
 ## GitHub Pages 배포
 
@@ -37,7 +36,7 @@ VR은 기존에 공개된 `https://ilmac-knu.github.io/statue-liberty-vr/` 주�
 2. 저장소 최상위에 `index.html`, `README.md`를 업로드합니다.
 3. **Settings → Pages → Build and deployment**에서 `Deploy from a branch`를 선택합니다.
 4. 브랜치는 `main`, 폴더는 `/(root)`를 선택하고 저장합니다.
-5. 배포가 완료되면 `https://ilmac-knu.github.io/statue-liberty-mission-xr/`에 접속합니다.
+5. 배포가 완료되면 `https://imm-content.github.io/statue-liberty-mission-xr/`에 접속합니다.
 
 ## 사용 방법
 
